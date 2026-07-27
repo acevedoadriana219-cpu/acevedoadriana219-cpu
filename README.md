@@ -22,41 +22,14 @@
 
 ### About
 
-I'm an **International Business Administrator** and **CMS Operations Specialist** who turns complex, cross-border operations into clean, reliable digital workflows. My work sits at the intersection of business strategy and execution: managing content systems, safeguarding quality, and connecting Latin American markets with global opportunities.
+I turn complex, cross-border operations into clean, reliable digital workflows — working where business strategy meets execution, with a bias toward **precision, process, and clarity**.
 
-I care about **precision, process, and clarity** — whether I'm coordinating operations across languages, ensuring a digital product meets its standards, or building the bridge between a business goal and the people it serves.
-
----
-
-### What I Do
-
-**🌐 Content Management & Digital Solutions**
-Managing and optimizing CMS platforms end to end — structuring content, streamlining publishing workflows, and delivering digital experiences that are consistent and scalable.
-
-**🤝 International Business & Market Bridging**
-Applying an international business background to connect LatAm and global markets, aligning operations, communication, and strategy across borders.
-
-**✅ Operations & Quality Assurance**
-Building dependable processes and rigorous QA practices that keep delivery smooth, standards high, and outcomes measurable.
-
-**🗣️ Bilingual Coordination (EN / ES)**
-Communicating and coordinating fluently in English and Spanish to keep multicultural teams and stakeholders aligned.
-
----
-
-### Core Strengths
-
-<p align="left">
-  <img src="https://img.shields.io/badge/CMS%20Operations-1a1a2e?style=flat-square" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Quality%20Assurance-2d2d44?style=flat-square" />
-  <img src="https://img.shields.io/badge/Process%20Optimization-1a1a2e?style=flat-square" />
-  <br/>
-  <img src="https://img.shields.io/badge/International%20Business-2d2d44?style=flat-square" />
-  <img src="https://img.shields.io/badge/Operations%20Management-1a1a2e?style=flat-square" />
-  <img src="https://img.shields.io/badge/Bilingual%20EN%20%2F%20ES-2d2d44?style=flat-square" />
-  <img src="https://img.shields.io/badge/Digital%20Strategy-1a1a2e?style=flat-square" />
-</p>
+| | |
+|---|---|
+| 🌐 **CMS & Digital Solutions** | Managing CMS platforms end to end: content structure, publishing workflows, scalable digital experiences. |
+| 🤝 **International Business** | Connecting LatAm and global markets — aligning operations, communication, and strategy across borders. |
+| ✅ **Operations & QA** | Dependable processes and rigorous quality checks that keep delivery smooth and standards high. |
+| 🗣️ **Bilingual (EN / ES)** | Keeping multicultural teams and stakeholders aligned in both languages. |
 
 ---
 
@@ -75,12 +48,11 @@ Communicating and coordinating fluently in English and Spanish to keep multicult
 
 ---
 
-### What I Bring to a Team
+### What I Bring
 
-- A business-first mindset that keeps every technical decision tied to real outcomes.
-- Calm, structured ownership of operations and quality — the kind that prevents problems instead of chasing them.
-- The ability to work across languages and cultures without losing nuance.
-- A genuine care for the details that make a digital product feel trustworthy.
+- A business-first mindset — every decision tied to a real outcome.
+- Structured ownership that prevents problems instead of chasing them.
+- Cross-cultural work without losing nuance.
 
 ---
 
